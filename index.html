@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Conecta Empleo — Práctica</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="encabezado">
+    <span class="marca">Conecta Empleo</span>
+    <nav aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#oportunidades">Oportunidades</a>
+    </nav>
+  </header>
+
+  <main id="inicio" class="contenedor">
+    <p class="etiqueta">PRÁCTICA DE HTML + CSS + JAVASCRIPT</p>
+    <h1>Tu próximo paso profesional empieza aquí</h1>
+    <p>Este es un sitio de entrenamiento. Aprenderemos a probarlo y publicarlo en GitHub Pages.</p>
+
+    <section class="tarjeta" id="oportunidades" aria-labelledby="titulo-oportunidades">
+      <h2 id="titulo-oportunidades">Oportunidades para estudiantes</h2>
+      <p>Descubre una recomendación de ejemplo basada en habilidades.</p>
+      <button id="recomendar" type="button">Ver sugerencia simulada</button>
+      <div id="resultado" class="resultado oculto" role="status" aria-live="polite">
+        <p class="nota-ia">SIMULACIÓN · No es una recomendación generada por IA real.</p>
+        <h3>Prácticas de análisis de datos</h3>
+        <p>Ejemplo: podría coincidir con tus conocimientos de Excel y estadística. Verifica siempre los requisitos publicados.</p>
+        <button id="ocultar" type="button" class="secundario">Ocultar sugerencia</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>Proyecto exclusivamente educativo · Datos y vacantes ficticios</footer>
+</body>
+</html>

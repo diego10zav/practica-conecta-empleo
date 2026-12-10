@@ -1,0 +1,20 @@
+:root { --azul: #17324d; --fondo: #f7fafc; --acento: #006b45; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: var(--fondo); color: var(--azul); line-height: 1.5; }
+.encabezado { background: var(--azul); color: white; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px max(20px, calc((100vw - 960px)/2)); flex-wrap: wrap; }
+.marca { font-weight: 700; font-size: 1.2rem; }
+nav { display: flex; gap: 18px; }
+nav a { color: white; text-decoration: none; }
+nav a:hover, nav a:focus-visible { text-decoration: underline; }
+.contenedor { max-width: 960px; margin: 58px auto; padding: 0 20px; }
+.etiqueta, .nota-ia { color: #426080; font-size: .75rem; font-weight: 700; letter-spacing: .035em; }
+h1 { max-width: 740px; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.13; }
+.tarjeta { margin-top: 30px; background: white; border: 1px solid #d9e3eb; border-radius: 16px; padding: 28px; box-shadow: 0 8px 28px #17324d0d; }
+button { background: var(--acento); color: white; border: 0; border-radius: 9px; padding: 13px 18px; font-weight: 700; font-size: 1rem; cursor: pointer; }
+button:hover { filter: brightness(.9); }
+button:focus-visible, a:focus-visible { outline: 3px solid #e5ab23; outline-offset: 3px; }
+.secundario { background: var(--azul); }
+.resultado { border-left: 4px solid var(--acento); margin-top: 22px; padding: 8px 18px; background: #f3f8f5; border-radius: 7px; }
+.oculto { display: none; }
+footer { text-align: center; padding: 22px; color: #55718a; font-size: .875rem; }
+@media (max-width: 560px) { .contenedor { margin-top: 34px; } .tarjeta { padding: 18px; } }
